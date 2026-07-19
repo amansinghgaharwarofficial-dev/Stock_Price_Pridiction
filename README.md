@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📈 Stock Price Predictor
 
 A Streamlit web app that predicts stock **closing prices** using historical price data and technical market indicators — SMA, EMA, RSI, MACD, and Bollinger Bands — powered by a scikit-learn (Random Forest / Linear Regression) model.
@@ -102,3 +103,6 @@ To set it:
 ## ⚠️ Disclaimer
 
 This project is for **educational purposes only**. It does not constitute financial advice. Stock markets are volatile and influenced by many factors this model does not capture — never make real investment decisions based solely on its output.
+=======
+# Stock_Price_Pridiction
+>>>>>>> be35b0213ae4e5b4959d919299a261964b7a793f
